@@ -35,6 +35,6 @@ I found these websites useful in developing this software:
 
 The following items I plan to fix, improve, and/or add to this project in the future:
 
-* [ ] Implement edit/delete transaction commands
-* [ ] Add basic encryption option for saved data
+* [ ] Implement edit/delete transaction commands in menu
+* [ ] Add basic encryption option in menu for saved data
 * [ ] Replace plain CSV save/load with proper CSV crate and robust parsing
